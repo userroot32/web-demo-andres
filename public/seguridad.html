@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seguridad Informática · SecBlog</title>
+  <meta name="description" content="Recursos, herramientas, guías y plataformas para aprender seguridad informática y hacking ético." />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <nav class="navbar" aria-label="Navegación principal">
+    <div class="container">
+      <a class="nav-brand" href="/">[ <span>SecBlog</span> ]</a>
+      <ul class="nav-links" role="list">
+        <li><a href="/">Inicio</a></li>
+        <li><a href="/seguridad.html">Seguridad</a></li>
+        <li><a href="/ocio.html">Ocio</a></li>
+        <li><a href="/sobre-mi.html">Sobre mí</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero de sección -->
+  <header class="hero" style="padding: 3.5rem 0 2rem;">
+    <div class="container">
+      <p class="hero-tag">// seguridad informática</p>
+      <h1>Recursos de <span class="highlight">ciberseguridad</span></h1>
+      <p>Herramientas, plataformas y guías seleccionadas para aprender hacking ético,
+         pentesting y defensa de sistemas.</p>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ── Categorías / áreas ── -->
+    <section aria-labelledby="areas-sec">
+      <div class="container">
+        <h2 id="areas-sec" class="section-title">Áreas de la ciberseguridad</h2>
+        <p class="section-subtitle">Principales disciplinas que explorar</p>
+
+        <div class="card-grid">
+
+          <article class="card">
+            <div class="card-icon">🌐</div>
+            <span class="card-tag tag-red">ofensivo</span>
+            <h3>Web Application Security</h3>
+            <p>OWASP Top 10, SQLi, XSS, CSRF, SSRF… La mayoría de bugs críticos en aplicaciones modernas.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">🖥️</div>
+            <span class="card-tag tag-red">ofensivo</span>
+            <h3>Red Team / Pentesting</h3>
+            <p>Reconocimiento, explotación y post-explotación en redes y sistemas corporativos.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">🔬</div>
+            <span class="card-tag tag-yellow">análisis</span>
+            <h3>Análisis de Malware</h3>
+            <p>Reverse engineering, análisis estático y dinámico de muestras maliciosas.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">🔐</div>
+            <span class="card-tag tag-blue">defensivo</span>
+            <h3>Blue Team / SOC</h3>
+            <p>SIEM, detección de intrusiones, respuesta a incidentes y análisis de logs.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">📡</div>
+            <span class="card-tag tag-yellow">análisis</span>
+            <h3>Redes y Protocolos</h3>
+            <p>TCP/IP, Wireshark, análisis de tráfico, ataques MITM y segmentación de red.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">🔑</div>
+            <span class="card-tag tag-green">fundamentos</span>
+            <h3>Criptografía</h3>
+            <p>Cifrado simétrico y asimétrico, hashing, PKI, TLS/SSL y criptoanálisis básico.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- ── Plataformas para practicar ── -->
+    <section id="practicar" aria-labelledby="prac-title">
+      <div class="container">
+        <h2 id="prac-title" class="section-title">
+          Plataformas para <span class="accent">practicar</span>
+        </h2>
+        <p class="section-subtitle">Aprende hackeando de forma legal y segura</p>
+
+        <ul class="resource-list">
+          <li>
+            <span class="icon">🟥</span>
+            <div class="info">
+              <strong>TryHackMe</strong>
+              <span>Ideal para principiantes. Rutas guiadas, máquinas virtuales en el navegador. Gratuito con opción premium.</span>
+            </div>
+            <span class="badge badge-beginner">Principiante</span>
+          </li>
+          <li>
+            <span class="icon">⬛</span>
+            <div class="info">
+              <strong>HackTheBox</strong>
+              <span>Laboratorios más desafiantes. Academia con cursos oficiales certificados. Muy valorado en la industria.</span>
+            </div>
+            <span class="badge badge-medium">Intermedio</span>
+          </li>
+          <li>
+            <span class="icon">🟦</span>
+            <div class="info">
+              <strong>PicoCTF</strong>
+              <span>CTF permanente orientado a estudiantes. Excelente para aprender los fundamentos de forma entretenida.</span>
+            </div>
+            <span class="badge badge-beginner">Principiante</span>
+          </li>
+          <li>
+            <span class="icon">🟩</span>
+            <div class="info">
+              <strong>PortSwigger Web Security Academy</strong>
+              <span>Laboratorios gratuitos sobre seguridad web. Los más completos para aprender vulnerabilidades web reales.</span>
+            </div>
+            <span class="badge badge-medium">Intermedio</span>
+          </li>
+          <li>
+            <span class="icon">🟨</span>
+            <div class="info">
+              <strong>Root-Me</strong>
+              <span>Más de 400 desafíos en múltiples categorías. Plataforma francesa muy completa y gratuita.</span>
+            </div>
+            <span class="badge badge-medium">Intermedio</span>
+          </li>
+          <li>
+            <span class="icon">🔴</span>
+            <div class="info">
+              <strong>CTFtime.org</strong>
+              <span>Calendario de competiciones CTF del mundo. Participa en equipos y acumula puntos globales.</span>
+            </div>
+            <span class="badge badge-hard">Avanzado</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- ── Herramientas esenciales ── -->
+    <section id="herramientas" aria-labelledby="tools-title">
+      <div class="container">
+        <h2 id="tools-title" class="section-title">
+          Herramientas <span class="accent">esenciales</span>
+        </h2>
+        <p class="section-subtitle">Las más usadas en pentesting y análisis de seguridad</p>
+
+        <div class="card-grid">
+
+          <article class="card">
+            <div class="card-icon">🔍</div>
+            <span class="card-tag tag-red">reconocimiento</span>
+            <h3>Nmap</h3>
+            <p>El escáner de puertos más usado. Descubre hosts, servicios, versiones y ejecuta scripts de detección.</p>
+            <code style="display:block;margin-top:.75rem;font-size:.78rem;color:var(--accent-green);background:var(--bg-secondary);padding:.4rem .6rem;border-radius:4px;"
+              data-copy="nmap -sV -sC -oN output.txt &lt;IP&gt;">
+              nmap -sV -sC -oN output.txt &lt;IP&gt;
+            </code>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">🕷️</div>
+            <span class="card-tag tag-red">web</span>
+            <h3>Burp Suite</h3>
+            <p>Proxy para interceptar y modificar tráfico HTTP/S. La herramienta de referencia para web pentesting.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">🐧</div>
+            <span class="card-tag tag-yellow">sistema operativo</span>
+            <h3>Kali Linux</h3>
+            <p>Distro Linux con más de 600 herramientas de seguridad preinstaladas. Puedes usarla en VM o USB.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">📡</div>
+            <span class="card-tag tag-blue">análisis</span>
+            <h3>Wireshark</h3>
+            <p>Captura y analiza paquetes de red en tiempo real. Imprescindible para entender protocolos de red.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">🔓</div>
+            <span class="card-tag tag-red">contraseñas</span>
+            <h3>Hashcat / John the Ripper</h3>
+            <p>Cracking de hashes por fuerza bruta y diccionario. Útil en CTFs y pruebas de contraseñas débiles.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">🐍</div>
+            <span class="card-tag tag-green">scripting</span>
+            <h3>Python para seguridad</h3>
+            <p>Automatización de tareas, exploit development y análisis. Aprende las librerías scapy, requests y pwntools.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- ── Recursos de aprendizaje ── -->
+    <section id="recursos" aria-labelledby="rec-title">
+      <div class="container">
+        <h2 id="rec-title" class="section-title">
+          Recursos de <span class="accent">aprendizaje</span>
+        </h2>
+        <p class="section-subtitle">Libros, cursos y canales recomendados</p>
+
+        <ul class="resource-list">
+          <li>
+            <span class="icon">📖</span>
+            <div class="info">
+              <strong>The Web Application Hacker's Handbook</strong>
+              <span>El libro de referencia para seguridad web. Explica las vulnerabilidades con profundidad.</span>
+            </div>
+            <span class="badge badge-medium">Libro</span>
+          </li>
+          <li>
+            <span class="icon">📖</span>
+            <div class="info">
+              <strong>Penetration Testing (Georgia Weidman)</strong>
+              <span>Introducción práctica al pentesting. Perfecto si estás empezando desde cero.</span>
+            </div>
+            <span class="badge badge-beginner">Libro</span>
+          </li>
+          <li>
+            <span class="icon">🎥</span>
+            <div class="info">
+              <strong>IppSec (YouTube)</strong>
+              <span>Walkthroughs de máquinas de HackTheBox. El mejor canal para aprender metodología de pentesting.</span>
+            </div>
+            <span class="badge badge-medium">Vídeo</span>
+          </li>
+          <li>
+            <span class="icon">🎥</span>
+            <div class="info">
+              <strong>LiveOverflow (YouTube)</strong>
+              <span>Exploits, CTFs, reversing y mucho más. Contenido técnico de calidad explicado con claridad.</span>
+            </div>
+            <span class="badge badge-medium">Vídeo</span>
+          </li>
+          <li>
+            <span class="icon">📰</span>
+            <div class="info">
+              <strong>The Hacker News</strong>
+              <span>Noticias diarias sobre vulnerabilidades, brechas de seguridad y ciberseguridad en general.</span>
+            </div>
+            <span class="badge badge-beginner">Noticias</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <span>Hecho con ☕ y curiosidad · Desplegado en <a href="https://workers.cloudflare.com/" target="_blank" rel="noopener noreferrer">Cloudflare Workers</a></span>
+        <nav class="footer-links" aria-label="Navegación del pie de página">
+          <a href="/">Inicio</a>
+          <a href="/seguridad.html">Seguridad</a>
+          <a href="/ocio.html">Ocio</a>
+          <a href="/sobre-mi.html">Sobre mí</a>
+        </nav>
+        <small>El contenido de este sitio es únicamente educativo.</small>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

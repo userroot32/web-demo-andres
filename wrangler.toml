@@ -1,0 +1,29 @@
+# =============================================================
+# Cloudflare Workers - Configuración principal
+# Docs: https://developers.cloudflare.com/workers/wrangler/configuration/
+# =============================================================
+
+name = "web-personal-seguridad"
+main = "src/worker.js"
+compatibility_date = "2024-01-01"
+
+# Sirve los archivos estáticos desde la carpeta /public
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+# Variables de entorno (no sensibles)
+[vars]
+ENVIRONMENT = "production"
+SITE_NAME = "SecBlog Personal"
+
+# Entorno de staging para pruebas antes de producción
+[env.staging]
+name = "web-personal-seguridad-staging"
+[env.staging.vars]
+ENVIRONMENT = "staging"
+
+# =============================================================
+# NOTA: Nunca pongas secretos (API keys, tokens) en este archivo.
+# Usa: wrangler secret put NOMBRE_SECRETO
+# =============================================================

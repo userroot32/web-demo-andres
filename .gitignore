@@ -1,0 +1,22 @@
+# Dependencias
+node_modules/
+.npm/
+
+# Wrangler
+.wrangler/
+.dev.vars          # Variables de entorno locales (NUNCA subir al repo)
+dist/
+
+# Secretos y configuración local sensible
+*.env
+.env
+.env.*
+secrets.json
+
+# Editores
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

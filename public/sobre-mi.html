@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sobre mí · SecBlog</title>
+  <meta name="description" content="Página sobre el autor de SecBlog: intereses, habilidades y forma de contacto." />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>" />
+  <link rel="stylesheet" href="/css/style.css" />
+
+  <style>
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 3rem;
+      align-items: start;
+    }
+    @media (max-width: 640px) {
+      .about-grid { grid-template-columns: 1fr; }
+    }
+    .avatar {
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background: var(--bg-card);
+      border: 3px solid var(--accent-green);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 5rem;
+      max-width: 180px;
+      margin: 0 auto;
+    }
+    .skill-bar {
+      margin-bottom: 1rem;
+    }
+    .skill-bar label {
+      display: flex;
+      justify-content: space-between;
+      font-size: .85rem;
+      margin-bottom: .35rem;
+      color: var(--text-muted);
+    }
+    .skill-bar label span:first-child { color: var(--text-primary); }
+    .bar-track {
+      background: var(--bg-card);
+      border-radius: 20px;
+      height: 6px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+    .bar-fill {
+      height: 100%;
+      border-radius: 20px;
+      background: linear-gradient(90deg, var(--accent-green), var(--accent-blue));
+      transition: width 1s ease;
+    }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 1rem;
+    }
+    .contact-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.25rem;
+      text-align: center;
+      transition: border-color var(--transition);
+    }
+    .contact-card:hover { border-color: var(--accent-green); }
+    .contact-card .icon { font-size: 1.8rem; margin-bottom: .5rem; }
+    .contact-card strong { display: block; font-size: .9rem; margin-bottom: .25rem; }
+    .contact-card span { font-size: .82rem; color: var(--text-muted); }
+    .timeline {
+      list-style: none;
+      position: relative;
+      padding-left: 1.5rem;
+    }
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: .4rem;
+      bottom: 0;
+      width: 2px;
+      background: var(--border);
+    }
+    .timeline li {
+      position: relative;
+      margin-bottom: 1.5rem;
+    }
+    .timeline li::before {
+      content: "";
+      position: absolute;
+      left: -1.65rem;
+      top: .4rem;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent-green);
+      border: 2px solid var(--bg-primary);
+    }
+    .timeline .year {
+      font-family: var(--font-mono);
+      font-size: .75rem;
+      color: var(--accent-green);
+      margin-bottom: .2rem;
+    }
+    .timeline strong { font-size: .95rem; display: block; }
+    .timeline p { font-size: .85rem; color: var(--text-muted); margin-top: .2rem; }
+  </style>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <nav class="navbar" aria-label="Navegación principal">
+    <div class="container">
+      <a class="nav-brand" href="/">[ <span>SecBlog</span> ]</a>
+      <ul class="nav-links" role="list">
+        <li><a href="/">Inicio</a></li>
+        <li><a href="/seguridad.html">Seguridad</a></li>
+        <li><a href="/ocio.html">Ocio</a></li>
+        <li><a href="/sobre-mi.html">Sobre mí</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero" style="padding: 3.5rem 0 2rem;">
+    <div class="container">
+      <p class="hero-tag">// sobre mí</p>
+      <h1>Hola, soy <span class="highlight">Andrés</span></h1>
+      <p>Apasionado de la ciberseguridad, maker ocasional y eterno aprendiz del mundo digital.</p>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ── Presentación ── -->
+    <section aria-labelledby="about-title">
+      <div class="container">
+        <div class="about-grid">
+          <!-- Avatar -->
+          <div class="text-center">
+            <div class="avatar" aria-hidden="true">🧑‍💻</div>
+            <p class="mt-2" style="font-family:var(--font-mono);font-size:.8rem;color:var(--text-muted);">// whoami</p>
+
+            <div class="mt-2">
+              <span class="badge badge-beginner" style="margin:.2rem;">Hacking ético</span>
+              <span class="badge badge-medium" style="margin:.2rem;">Linux</span>
+              <span class="badge badge-beginner" style="margin:.2rem;">Python</span>
+              <span class="badge badge-medium" style="margin:.2rem;">CTF player</span>
+            </div>
+          </div>
+
+          <!-- Texto -->
+          <div>
+            <h2 id="about-title" class="section-title" style="margin-bottom:1rem;">
+              ¿Quién soy?
+            </h2>
+            <p style="color:var(--text-muted);margin-bottom:1rem;">
+              Soy una persona apasionada por la seguridad informática que empezó como hobby
+              y poco a poco se fue convirtiendo en algo más serio. Este blog nace como espacio
+              personal para organizar mis aprendizajes y compartirlos con quien pueda servirle.
+            </p>
+            <p style="color:var(--text-muted);margin-bottom:1rem;">
+              Cuando no estoy delante del ordenador me gusta hacer proyectos maker con
+              Raspberry Pi, participar en CTFs online y ver series de tecnología y ciencia ficción.
+            </p>
+            <p style="color:var(--text-muted);">
+              Esta web la despliego en <strong style="color:var(--text-primary)">Cloudflare Workers</strong>
+              porque es gratuito, rapidísimo y me permite aprender sobre edge computing al mismo tiempo.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- ── Habilidades ── -->
+    <section aria-labelledby="skills-title">
+      <div class="container" style="max-width:700px;">
+        <h2 id="skills-title" class="section-title">Habilidades</h2>
+        <p class="section-subtitle">Nivel autodidacta y en constante mejora</p>
+
+        <div class="skill-bar">
+          <label><span>Linux / Bash</span><span>75%</span></label>
+          <div class="bar-track"><div class="bar-fill" style="width:75%"></div></div>
+        </div>
+        <div class="skill-bar">
+          <label><span>Seguridad web (OWASP)</span><span>60%</span></label>
+          <div class="bar-track"><div class="bar-fill" style="width:60%"></div></div>
+        </div>
+        <div class="skill-bar">
+          <label><span>Python scripting</span><span>55%</span></label>
+          <div class="bar-track"><div class="bar-fill" style="width:55%"></div></div>
+        </div>
+        <div class="skill-bar">
+          <label><span>Redes / TCP-IP</span><span>65%</span></label>
+          <div class="bar-track"><div class="bar-fill" style="width:65%"></div></div>
+        </div>
+        <div class="skill-bar">
+          <label><span>CTF (TryHackMe / HTB)</span><span>50%</span></label>
+          <div class="bar-track"><div class="bar-fill" style="width:50%"></div></div>
+        </div>
+        <div class="skill-bar">
+          <label><span>HTML / CSS / JS</span><span>70%</span></label>
+          <div class="bar-track"><div class="bar-fill" style="width:70%"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- ── Trayectoria / Timeline ── -->
+    <section aria-labelledby="timeline-title">
+      <div class="container" style="max-width:700px;">
+        <h2 id="timeline-title" class="section-title">Mi camino en ciberseguridad</h2>
+        <p class="section-subtitle">Del interés casual a la práctica constante</p>
+
+        <ul class="timeline">
+          <li>
+            <div class="year">2020</div>
+            <strong>Primeros pasos con Linux</strong>
+            <p>Instalé Kali Linux por primera vez. Me perdí durante semanas pero aprendí más que en años.</p>
+          </li>
+          <li>
+            <div class="year">2021</div>
+            <strong>TryHackMe y los primeros CTFs</strong>
+            <p>Completé las primeras rutas de aprendizaje y empecé a entender conceptos de pentesting básico.</p>
+          </li>
+          <li>
+            <div class="year">2022</div>
+            <strong>HackTheBox y scripting en Python</strong>
+            <p>Empecé máquinas de dificultad media. Automaticé tareas repetitivas con Python y bash.</p>
+          </li>
+          <li>
+            <div class="year">2023 - 2024</div>
+            <strong>Seguridad web y Burp Suite</strong>
+            <p>PortSwigger Academy y laboratorios de OWASP. El mundo del web hacking se convirtió en mi especialidad.</p>
+          </li>
+          <li>
+            <div class="year">2025 →</div>
+            <strong>Este blog y Cloudflare Workers</strong>
+            <p>Documento mi aprendizaje públicamente y experimento con edge computing y despliegue moderno.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- ── Contacto ── -->
+    <section aria-labelledby="contact-title">
+      <div class="container">
+        <h2 id="contact-title" class="section-title">Contacto</h2>
+        <p class="section-subtitle">Si tienes preguntas, sugerencias o simplemente quieres charlar</p>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="icon">🐦</div>
+            <strong>Twitter / X</strong>
+            <span>@tu_usuario</span>
+          </div>
+          <div class="contact-card">
+            <div class="icon">💼</div>
+            <strong>LinkedIn</strong>
+            <span>tu-perfil-linkedin</span>
+          </div>
+          <div class="contact-card">
+            <div class="icon">🐙</div>
+            <strong>GitHub</strong>
+            <span>github.com/tu-usuario</span>
+          </div>
+          <div class="contact-card">
+            <div class="icon">📧</div>
+            <strong>Email</strong>
+            <span>tu@correo.com</span>
+          </div>
+        </div>
+
+        <p class="mt-3" style="color:var(--text-muted);font-size:.85rem;text-align:center;">
+          No doy soporte técnico individualizado ni realizo pruebas de penetración
+          sin contrato formal. Todo el contenido del blog es educativo.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <span>Hecho con ☕ y curiosidad · Desplegado en <a href="https://workers.cloudflare.com/" target="_blank" rel="noopener noreferrer">Cloudflare Workers</a></span>
+        <nav class="footer-links" aria-label="Navegación del pie de página">
+          <a href="/">Inicio</a>
+          <a href="/seguridad.html">Seguridad</a>
+          <a href="/ocio.html">Ocio</a>
+          <a href="/sobre-mi.html">Sobre mí</a>
+        </nav>
+        <small>El contenido de este sitio es únicamente educativo.</small>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

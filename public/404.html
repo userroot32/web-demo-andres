@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 - Página no encontrada · SecBlog</title>
+  <meta name="robots" content="noindex" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+  <nav class="navbar" aria-label="Navegación principal">
+    <div class="container">
+      <a class="nav-brand" href="/">[ <span>SecBlog</span> ]</a>
+      <ul class="nav-links" role="list">
+        <li><a href="/">Inicio</a></li>
+        <li><a href="/seguridad.html">Seguridad</a></li>
+        <li><a href="/ocio.html">Ocio</a></li>
+        <li><a href="/sobre-mi.html">Sobre mí</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main">
+    <div class="container">
+      <div class="error-page">
+        <div class="error-code">404</div>
+        <h1 style="font-size:1.5rem;">Página no encontrada</h1>
+        <p style="color:var(--text-muted);max-width:400px;">
+          La ruta que buscas no existe o fue eliminada.
+          Puede que hayas escrito mal la URL.
+        </p>
+        <div class="terminal" style="max-width:420px;width:100%;" aria-hidden="true">
+          <div class="terminal-bar">
+            <span class="terminal-dot red"></span>
+            <span class="terminal-dot yellow"></span>
+            <span class="terminal-dot green"></span>
+          </div>
+          <div class="terminal-body">
+            <div><span class="t-prompt">$</span> <span class="t-cmd">curl https://secblog.dev<span id="error-path" class="t-warn"></span></span></div>
+            <div><span class="t-out">HTTP/2 404 Not Found</span></div>
+            <div><span class="t-out">{"error": "page_not_found"}</span></div>
+          </div>
+        </div>
+        <a href="/" class="btn btn-primary">Volver al inicio</a>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    // Mostrar la ruta que causó el 404
+    const pathEl = document.getElementById("error-path");
+    if (pathEl) pathEl.textContent = window.location.pathname;
+  </script>
+</body>
+</html>
