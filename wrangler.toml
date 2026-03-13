@@ -3,7 +3,7 @@
 # Docs: https://developers.cloudflare.com/workers/wrangler/configuration/
 # =============================================================
 
-name = "web-personal-seguridad"
+name = "web-demo-andres"
 main = "src/worker.js"
 compatibility_date = "2024-01-01"
 
